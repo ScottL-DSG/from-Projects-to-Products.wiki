@@ -6,7 +6,7 @@ have submitted a question via Help/Contact Us
 
 ## internet search results
 https://talk.commonmark.org/t/introducing-markdown-extensions-for-form-input/432
-
+  > "A few years ago, i created some extensions for markdown - specifically for collecting user input. Scroll to the bottom for an example of creating a form"
 
 https://stackoverflow.com/questions/24051693/input-form-in-markdown
   > "this is a fork of ChiperSoft's fork of the WMD Editor. WMD is a javascript code editor and parser for the Markdown formatting language. The goal of this fork is to add support for simple input elements and forms to Markdown."
