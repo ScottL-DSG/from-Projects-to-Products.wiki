@@ -1,14 +1,48 @@
 @johncatlos
 
-attempting to create a form/table - with embedded input elements - in Markdown 
+## Objective: attempting to create a form/table - with embedded input elements - in Markdown 
 
 have submitted a question via Help/Contact Us
 
-internet search results:
+## internet search results
+https://talk.commonmark.org/t/introducing-markdown-extensions-for-form-input/432
+
+
 https://stackoverflow.com/questions/24051693/input-form-in-markdown
   > "this is a fork of ChiperSoft's fork of the WMD Editor. WMD is a javascript code editor and parser for the Markdown formatting language. The goal of this fork is to add support for simple input elements and forms to Markdown."
 
-form(action='/save')
-  input(name='name')
-  input(name='email')
-  input(type='submit', value='Save')
+
+## Test Syntax
+
+<input type="text" name="Choose an Email ?"/>
+<BR>
+Choose a password
+<input type="password" name="Choose a password"/>
+<BR>
+Describe why you want to register
+<textarea name="Describe why you want to register"><textarea>   
+<BR>
+<input type="button" value="ok" />
+
+Drop-down list
+Choose a *car*:
+*  [  Volvo  ]
+*  [  Saab   ]
+*  [- Fiat  -]
+*  [  Audi   ]
+
+Buttons
+submit button: [>> TEXT HERE <<]
+reset button: [!! TEXT HERE !!]
+
+!form: Form Header Name
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Choose an *email*?:  ______________
+Choose a *password*: ***___________
+
+Describe why you want to register:
+[________________________________]
+[________________________________]{description}
+
+*Gender*: [ "male" / "female" ]
