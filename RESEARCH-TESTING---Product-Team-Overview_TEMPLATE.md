@@ -18,6 +18,11 @@ https://stackoverflow.com/questions/24051693/input-form-in-markdown
 
 ## Test Syntax
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 <input type="text" id="name" name="name"/>
 
 <input type="text" name="Choose an Email ?"/>
