@@ -1,4 +1,8 @@
+@johncatlos
+
 attempting to create a form/table - with embedded input elements - in Markdown 
+
+have submitted a question via Help/Contact Us
 
 internet search results:
 https://stackoverflow.com/questions/24051693/input-form-in-markdown
