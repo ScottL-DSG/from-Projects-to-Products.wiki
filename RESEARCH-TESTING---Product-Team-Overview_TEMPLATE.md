@@ -1,4 +1,4 @@
-@johncatlos
+@dsgjcat
 
 ## Objective: attempting to create a form/table - with embedded input elements - in Markdown 
 
@@ -13,6 +13,8 @@ https://stackoverflow.com/questions/24051693/input-form-in-markdown
 
 
 ## Test Syntax
+
+<input type="text" id="name" name="name"/>
 
 <input type="text" name="Choose an Email ?"/>
 <BR>
