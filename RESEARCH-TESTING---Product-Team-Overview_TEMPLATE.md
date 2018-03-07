@@ -4,6 +4,10 @@
 
 have submitted a question via Help/Contact Us
 
+## GitHub Help pages
+https://help.github.com/articles/organizing-information-with-tables/
+  > You can build tables to organize information in comments, issues, pull requests, and wikis
+
 ## internet search results
 https://talk.commonmark.org/t/introducing-markdown-extensions-for-form-input/432
   > "A few years ago, i created some extensions for markdown - specifically for collecting user input. Scroll to the bottom for an example of creating a form"
