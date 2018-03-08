@@ -7,6 +7,9 @@
 submitted a question via Help/Contact Us on 3/7/18
   > A: Hi Scott! Thanks for writing in! I am not aware of such functionality. If I am understanding what you would like to do, it sounds wikis are not the best medium. Would Google Forms or Sheets be better for what you are looking to do? Cheers, Petros
 
+also, regarding @mentions on wiki pages
+  > Hi Scott, Thanks for your follow-up questions about the wiki. I've determined that @ mentions do not work on Wiki pages. Our documentation in the following article seems to indicate it should work, but is not correct (https://help.github.com/articles/about-writing-and-formatting-on-github/). We're always working to improve GitHub and we consider every suggestion we receive. I don't show that we are planning to offer support for @ mentions on a Wiki page this year, but I have added it to our internal Feature Request List. We can't say if/when we may add a feature, however your feedback has definitely been recorded. I have also notified our documentation team that the above referenced help article needs to be edited to clarify that @ mentions are not supported on Wiki pages. Thanks, Steve, GitHub Support
+
 ## GitHub Help Pages
 https://guides.github.com/features/mastering-markdown/
 
