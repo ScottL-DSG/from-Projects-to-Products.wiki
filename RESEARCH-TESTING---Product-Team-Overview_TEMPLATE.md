@@ -30,6 +30,8 @@ https://stackoverflow.com/questions/24051693/input-form-in-markdown
 - [ ] Push my commits to GitHub
 - [ ] Open a pull request
 
+:+1: 
+
 <input type="text" id="name" name="name"/>
 
 <input type="text" name="Choose an Email ?"/>
