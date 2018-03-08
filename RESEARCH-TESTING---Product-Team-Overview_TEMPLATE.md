@@ -26,6 +26,10 @@ https://stackoverflow.com/questions/24051693/input-form-in-markdown
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
+- [x] Finish my changes
+- [ ] Push my commits to GitHub
+- [ ] Open a pull request
+
 <input type="text" id="name" name="name"/>
 
 <input type="text" name="Choose an Email ?"/>
