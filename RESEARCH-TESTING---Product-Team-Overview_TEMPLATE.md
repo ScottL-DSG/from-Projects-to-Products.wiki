@@ -1,7 +1,7 @@
 @Dsgjcat
 @dsgjcat
 
-## Objective: attempting to create a form/table - with embedded input elements - in Markdown 
+## Objective: create a form/table - with embedded input elements - in Markdown that allows for aggregation/manipulation of data
 
 ## GitHub Support
 submitted a question via Help/Contact Us on 3/7/18
