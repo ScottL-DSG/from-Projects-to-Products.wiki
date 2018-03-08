@@ -3,13 +3,15 @@
 
 ## Objective: attempting to create a form/table - with embedded input elements - in Markdown 
 
-have submitted a question via Help/Contact Us
+## GitHub Support
+submitted a question via Help/Contact Us on 3/7/18
+  > A: Hi Scott! Thanks for writing in! I am not aware of such functionality. If I am understanding what you would like to do, it sounds wikis are not the best medium. Would Google Forms or Sheets be better for what you are looking to do? Cheers, Petros
 
-## GitHub Help pages
+## GitHub Help Pages
 https://help.github.com/articles/organizing-information-with-tables/
   > You can build tables to organize information in comments, issues, pull requests, and wikis
 
-## internet search results
+## Internet Search Results
 https://talk.commonmark.org/t/introducing-markdown-extensions-for-form-input/432
   > "A few years ago, i created some extensions for markdown - specifically for collecting user input. Scroll to the bottom for an example of creating a form"
 
