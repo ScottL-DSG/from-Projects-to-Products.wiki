@@ -20,6 +20,10 @@ https://talk.commonmark.org/t/introducing-markdown-extensions-for-form-input/432
 https://stackoverflow.com/questions/24051693/input-form-in-markdown
   > "this is a fork of ChiperSoft's fork of the WMD Editor. WMD is a javascript code editor and parser for the Markdown formatting language. The goal of this fork is to add support for simple input elements and forms to Markdown."
 
+https://github.com/bosky101/marksup
+  > The goal of Markup is to create an intuitive language able to create form elements, where content might be more interactive. Hence the 'up'. Markdown is known to render read-only text aptly,
+ 
+ > Marksup is free software, available under the terms of a BSD-style open source license.
 
 ## Test Syntax
 
