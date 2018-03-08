@@ -34,37 +34,12 @@ https://stackoverflow.com/questions/24051693/input-form-in-markdown
 
 :+1: 
 
-<input type="text" id="name" name="name"/>
 
-<input type="text" name="Choose an Email ?"/>
-<BR>
-Choose a password
-<input type="password" name="Choose a password"/>
-<BR>
-Describe why you want to register
-<textarea name="Describe why you want to register"><textarea>   
-<BR>
-<input type="button" value="ok" />
-
-Drop-down list
 Choose a *car*:
 *  [  Volvo  ]
 *  [  Saab   ]
 *  [- Fiat  -]
 *  [  Audi   ]
 
-Buttons
-submit button: [>> TEXT HERE <<]
-reset button: [!! TEXT HERE !!]
-
-!form: Form Header Name
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
 Choose an *email*?:  ______________
 Choose a *password*: ***___________
-
-Describe why you want to register:
-[________________________________]
-[________________________________]{description}
-
-*Gender*: [ "male" / "female" ]
