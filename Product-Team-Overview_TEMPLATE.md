@@ -11,20 +11,19 @@ CSC Associate Journey Phase (if applicable):
 Value Statement (elevator speech -- how does this team drive incremental value to the customer?):		
 
 Applicable Sub Products (if any):
-				
-Key Stakeholders	Notes/Description (if needed)			
-[ Stakeholder 1 ]				
-[ Stakeholder 2 ]				
-[ Stakeholder 3 ]				
-etc.				
-				
-List of EPICS (Customer Value Themes)	Notes/Description (if needed)			
-[ Theme 1 ]				
-[ Theme 2 ]				
-[ Theme 3 ]				
-etc.				
-				
-				
+
+Key Stakeholders (include notes/description if needed):
+* Stakeholder 1
+* Stakeholder 2
+* Stakeholder 3
+* etc
+
+List of EPICS/customer value themes (including notes/description if needed)
+* Theme 1
+* Theme 2
+* Theme 3
+* etc
+			
 Features/Functions/Processes/Scope	Notes/Description (if needed)			
 [ Item 1 ]				
 [ Item 2 ]				
