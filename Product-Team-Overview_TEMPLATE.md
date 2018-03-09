@@ -18,43 +18,41 @@ Key Stakeholders (include notes/description if needed):
 * Stakeholder 3
 * etc
 
-List of EPICS/customer value themes (including notes/description if needed)
+List of EPICS/customer value themes (include notes/description if needed)
 * Theme 1
 * Theme 2
 * Theme 3
 * etc
-			
-Features/Functions/Processes/Scope	Notes/Description (if needed)			
-[ Item 1 ]				
-[ Item 2 ]				
-[ Item 3 ]				
-etc.				
+
+Features/Functions/Processes/Scope (include notes/description if needed)
+* Item 1
+* Item 2
+* Item 3
+* etc
+
+Economic Targets/Goals (include notes/description if needed)
+* Annual Goal 1
+* Annual Goal 2
+* Annual Goal 3
+* etc.
+* 2018 Specific Goal 1
+* 2018 Specific Goal 2
+* 2018 Specific Goal 3
+* etc.
+
+Services / API's Owned by this Product Team (must include one of the following designations: **Legacy maintenance** = a legacy implementation that we are continuing to use but *not* enhancing; **Ongoing** = a system that we are continuing to use and enhance; **Scheduled for retirement** = a system that we are purposefully engaged in activities to retire)
+
+* Service 1
+* Service 2
+* Service 3
+* etc.
 				
-				
-Economic Targets/Goals	Notes/Description (if needed)			
-Annual Goal 1				
-Annual Goal 2				
-Annual Goal 3				
-etc.				
-2018 Specific Goal 1				
-2018 Specific Goal 2				
-2018 Specific Goal 3				
-etc.				
-				
-				
-Services / API's Owned by this Product Team	Notes/Description (must include designation of "ongoing, "legacy maintenance," or "scheduled for retirement")			
-Service 1				
-Service 2				
-Service 3				
-etc.				
-				
-				
-Systems / Applications Owned by this Product Team	Notes/Description (if needed)			
-System 1				
-System 2				
-System 3				
-Application 1				
-etc.				
+Systems / Applications Owned by this Product Team (include notes/description if needed)			
+* System 1
+* System 2
+* System 3
+* Application 1
+* etc.
 				
 Known non-standard uses of the information owned by this product	Notes/Description (be clear about plans to migrate legacy uses to the standard interfaces of this product)			
 System 1				
