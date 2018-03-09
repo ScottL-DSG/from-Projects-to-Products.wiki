@@ -1,4 +1,3 @@
-		
 Product Name:
 
 Product Description:
