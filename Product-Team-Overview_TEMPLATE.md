@@ -70,31 +70,30 @@ Affiliated 2018 Initiatives (include notes/description if needed)
 				
 **Team Members**:	Name / Role / Key Skillset & Experience
 
-Product Manager:	xxxx / xxxx / xxxx
+- Product Manager:	xxxx / xxxx / xxxx
 
-Affiliated Delivery Manager:	xxxx / xxxx / xxxxx	
+- Affiliated Delivery Manager:	xxxx / xxxx / xxxxx	
 
-Designer	xxxx / xxxx / xxxx
+- Designer	xxxx / xxxx / xxxx
 
-Designer	xxxx / xxxx / xxxx
+- Designer	xxxx / xxxx / xxxx
 
-Designer	xxxx / xxxx / xxxx
+- Designer	xxxx / xxxx / xxxx
 
-Designer	xxxx / xxxx / xxxx
+- Designer	xxxx / xxxx / xxxx
 
-Engineer	xxxx / xxxx / xxxx
+- Engineer	xxxx / xxxx / xxxx
 
-Engineer	xxxx / xxxx / xxxx
+- Engineer	xxxx / xxxx / xxxx
 
-Engineer	xxxx / xxxx / xxxx
+- Engineer	xxxx / xxxx / xxxx
 
-Engineer	xxxx / xxxx / xxxx
+- Engineer	xxxx / xxxx / xxxx
 
-Engineer	xxxx / xxxx / xxxx
+- Engineer	xxxx / xxxx / xxxx
 
-Engineer	xxxx / xxxx / xxxx
+- Engineer	xxxx / xxxx / xxxx
 
-Engineer	xxxx / xxxx / xxxx
+- Engineer	xxxx / xxxx / xxxx
 
-Engineer	xxxx / xxxx / xxxx
-				
+- Engineer	xxxx / xxxx / xxxx
