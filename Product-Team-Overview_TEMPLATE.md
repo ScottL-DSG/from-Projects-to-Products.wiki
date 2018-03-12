@@ -54,33 +54,47 @@ Systems / Applications Owned by this Product Team (include notes/description if 
 * Application 1
 * etc.
 				
-Known non-standard uses of the information owned by this product	Notes/Description (be clear about plans to migrate legacy uses to the standard interfaces of this product)			
-System 1				
-System 2				
-System 3				
-Application 1				
-etc.				
+Known non-standard uses of the information owned by this product (include notes/description; please be clear about plans to migrate legacy uses to the standard interfaces of this product
+* System 1
+* System 2
+* System 3
+* Application 1
+* etc.
 				
-Affiliated 2018 Initiatives	Notes/Description (if needed)			
-Project 1				
-Project 2				
-Project 3				
-Project 4				
-Project 5				
+Affiliated 2018 Initiatives (include notes/description if needed)
+* Project 1
+* Project 2
+* Project 3
+* Project 4
+* Project 5
 				
-Team Members:	Name	Role	Key Skillset/Experience	
-Product Manager:	xxx	xxxx	xxxxx	
-Affiliated Delivery Manager:	xxx	xxxx	xxxxx	
-Designer	xxx	xxxx	xxxxx	
-Designer	xxx	xxxx	xxxxx	
-Designer	xxx	xxxx	xxxxx	
-Designer	xxx	xxxx	xxxxx	
-Engineer	xxx	xxxx	xxxxx	
-Engineer	xxx	xxxx	xxxxx	
-Engineer	xxx	xxxx	xxxxx	
-Engineer	xxx	xxxx	xxxxx	
-Engineer	xxx	xxxx	xxxxx	
-Engineer	xxx	xxxx	xxxxx	
-Engineer	xxx	xxxx	xxxxx	
-Engineer	xxx	xxxx	xxxxx	
+**Team Members**:	Name / Role / Key Skillset & Experience
+
+Product Manager:	xxxx / xxxx / xxxx
+
+Affiliated Delivery Manager:	xxxx / xxxx / xxxxx	
+
+Designer	xxxx / xxxx / xxxx
+
+Designer	xxxx / xxxx / xxxx
+
+Designer	xxxx / xxxx / xxxx
+
+Designer	xxxx / xxxx / xxxx
+
+Engineer	xxxx / xxxx / xxxx
+
+Engineer	xxxx / xxxx / xxxx
+
+Engineer	xxxx / xxxx / xxxx
+
+Engineer	xxxx / xxxx / xxxx
+
+Engineer	xxxx / xxxx / xxxx
+
+Engineer	xxxx / xxxx / xxxx
+
+Engineer	xxxx / xxxx / xxxx
+
+Engineer	xxxx / xxxx / xxxx
 				
